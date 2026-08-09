@@ -1,0 +1,28 @@
+[project]
+name = "mon-projet-ml"
+version = "0.1.0"
+description = "Projet Machine Learning"
+authors = [
+    { name = "Haroun Tanane" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "jupyter",
+    "ipykernel",
+    "xgboost",
+    "shap"
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "black",
+    "ruff"
+]
